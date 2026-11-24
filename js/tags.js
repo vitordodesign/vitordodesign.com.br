@@ -25,12 +25,9 @@ export const TAGS = [
     { id: 'wordpress', label: 'WordPress' },
     { id: 'elementor', label: 'Elementor' },
     { id: 'betheme', label: 'BeTheme' },
-    { id: 'html', label: 'HTML5' },
-    { id: 'css', label: 'CSS3' },
+    { id: 'html', label: 'HTML' },
+    { id: 'css', label: 'CSS' },
     { id: 'javascript', label: 'JavaScript' },
-    { id: '16-9', label: '16:9' },
-    { id: '4-3', label: '4:3' },
-    { id: '3-4', label: '3:4' }
 ];
 
 // "After Effects", "after-effects" e "aftereffects" viram a mesma chave

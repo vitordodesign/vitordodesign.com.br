@@ -280,9 +280,9 @@
     "id": "motion-tudo-sobre-a-poli",
     "tipo": "designs",
     "categoria": ["video"],
-    "titulo": "Motion Poli | Plataforma de Vendas no WhatsApp",
+    "titulo": "Poli Digital | Plataforma de Vendas no WhatsApp",
     "descricao": "Suspendisse dignissim lorem non nulla commodo vulputate. Ut at justo sed enim placerat congue. Nam et rhoncus nisi, in dapibus purus. Proin ut quam efficitur, varius purus vel, rutrum massa. In ac mi quis nibh luctus dapibus sed ut arcu. Nulla condimentum aliquam ornare. Ut mollis in augue ullamcorper aliquam. Quisque consectetur dolor ipsum. Sed eget tincidunt eros. Cras at metus sit amet metus consectetur commodo. Vestibulum egestas augue magna, vel varius ipsum pellentesque eget. Pellentesque vel suscipit ex. Nam et euismod ex. Nullam semper nisl ut ante pulvinar, vitae placerat enim porta. Quisque tempus rutrum feugiat.",
-    "tags": ["motion", "illustrator"],
+    "tags": ["motion", "premiere", "after-effects"],
     "thumb": "img/portfolio/designs/thumb-motion-tudo-sobre-a-poli.webp",
     "videoUrl": "https://www.youtube.com/watch?v=WAvJKtGvZOM",
     "formato": "video"
@@ -423,7 +423,7 @@
     "categoria": ["video"],
     "titulo": "Poli Digital | Plataforma com Chatbot",
     "descricao": "Suspendisse dignissim lorem non nulla commodo vulputate. Ut at justo sed enim placerat congue. Nam et rhoncus nisi, in dapibus purus. Proin ut quam efficitur, varius purus vel, rutrum massa. In ac mi quis nibh luctus dapibus sed ut arcu. Nulla condimentum aliquam ornare. Ut mollis in augue ullamcorper aliquam. Quisque consectetur dolor ipsum. Sed eget tincidunt eros. Cras at metus sit amet metus consectetur commodo. Vestibulum egestas augue magna, vel varius ipsum pellentesque eget. Pellentesque vel suscipit ex. Nam et euismod ex. Nullam semper nisl ut ante pulvinar, vitae placerat enim porta. Quisque tempus rutrum feugiat.",
-    "tags": ["anuncio", "premiere", "after-effects"],
+    "tags": ["anuncio", "premiere", "after-effects", "motion"],
     "thumb": "img/portfolio/designs/thumb-anuncio-poli-digital-plataforma.webp",
     "videoUrl": "https://youtube.com/shorts/bgEbSisNfrQ",
     "formato": "video"
@@ -512,6 +512,22 @@
     "thumb": "img/portfolio/designs/thumb-campos-sanches-uniforme.webp",
     "videoUrl": "https://youtube.com/shorts/757pQDMqpJo",
     "formato": "video"
+  },
+
+  {
+    "id": "cardapio-hotburger",
+    "tipo": "designs",
+    "categoria": ["papelaria"],
+    "titulo": "Cardápio Hot Burger",
+    "descricao": "Suspendisse dignissim lorem non nulla commodo vulputate. Ut at justo sed enim placerat congue. Nam et rhoncus nisi, in dapibus purus. Proin ut quam efficitur, varius purus vel, rutrum massa. In ac mi quis nibh luctus dapibus sed ut arcu. Nulla condimentum aliquam ornare. Ut mollis in augue ullamcorper aliquam. Quisque consectetur dolor ipsum. Sed eget tincidunt eros. Cras at metus sit amet metus consectetur commodo. Vestibulum egestas augue magna, vel varius ipsum pellentesque eget. Pellentesque vel suscipit ex. Nam et euismod ex. Nullam semper nisl ut ante pulvinar, vitae placerat enim porta. Quisque tempus rutrum feugiat.Suspendisse dignissim lorem non nulla commodo vulputate. Ut at justo sed enim placerat congue. Nam et rhoncus nisi, in dapibus purus. Proin ut quam efficitur, varius purus vel, rutrum massa. In ac mi quis nibh luctus dapibus sed ut arcu. Nulla condimentum aliquam ornare. Ut mollis in augue ullamcorper aliquam. Quisque consectetur dolor ipsum. Sed eget tincidunt eros. Cras at metus sit amet metus consectetur commodo. Vestibulum egestas augue magna, vel varius ipsum pellentesque eget. Pellentesque vel suscipit ex. Nam et euismod ex. Nullam semper nisl ut ante pulvinar, vitae placerat enim porta. Quisque tempus rutrum feugiat.",
+    "tags": ["cardapio", "illustrator"],
+    "thumb": "img/portfolio/designs/hotburger-cardapio/thumb-hotburger-cardapio.jpg",
+    "formato": "galeria",
+    "imagens": [
+      "img/portfolio/designs/hotburger-cardapio/hotburger-cardapio1.jpg",
+      "img/portfolio/designs/hotburger-cardapio/hotburger-cardapio2.jpg",
+      "img/portfolio/designs/hotburger-cardapio/hotburger-cardapio3.jpg"
+    ]
   }
 
 ]
