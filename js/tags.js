@@ -11,12 +11,14 @@ export const TAGS = [
     { id: 'blog', label: 'Blog' },
     { id: 'anuncio', label: 'Anúncio' },
     { id: 'motion', label: 'Motion' },
-    { id: 'reel', label: 'Reel' },
+    { id: 'reels', label: 'Reels' },
     { id: 'ebook', label: 'Ebook' },
     { id: 'carrossel', label: 'Carrossel' },
-    { id: 'cartao-de-visita', label: 'Cartão de visita' },
-    { id: 'papel-timbrado', label: 'Papel timbrado' },
-    { id: 'assinatura-de-email', label: 'Assinatura de email' },
+    { id: 'cartao-de-visita', label: 'Cartão de Visita' },
+    { id: 'pasta-bolsa', label: 'Pasta Bolsa' },
+    { id: 'papel-timbrado', label: 'Papel Timbrado' },
+    { id: 'cardapio', label: 'Cardápio' },
+    { id: 'assinatura-de-email', label: 'Assinatura de Email' },
     { id: 'illustrator', label: 'Illustrator' },
     { id: 'premiere', label: 'Premiere' },
     { id: 'photoshop', label: 'Photoshop' },
@@ -25,12 +27,9 @@ export const TAGS = [
     { id: 'wordpress', label: 'WordPress' },
     { id: 'elementor', label: 'Elementor' },
     { id: 'betheme', label: 'BeTheme' },
-    { id: 'html', label: 'HTML5' },
-    { id: 'css', label: 'CSS3' },
+    { id: 'html', label: 'HTML' },
+    { id: 'css', label: 'CSS' },
     { id: 'javascript', label: 'JavaScript' },
-    { id: '16-9', label: '16:9' },
-    { id: '4-3', label: '4:3' },
-    { id: '3-4', label: '3:4' }
 ];
 
 // "After Effects", "after-effects" e "aftereffects" viram a mesma chave

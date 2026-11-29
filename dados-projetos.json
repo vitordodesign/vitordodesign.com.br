@@ -43,7 +43,7 @@
     "tags": ["portfolio", "wordpress", "html", "css", "betheme"],
     "thumb": "img/portfolio/websites/thumb-luidecor.webp",
     "imagemFull": "img/portfolio/websites/home-page-luidecor.webp",
-    "linkOnline": "https://site.vitormartins.net/luidecor/",
+    "linkOnline": "https://site.vitordodesign.com.br/luidecor/",
     "formato": "scroll"
   },
   
@@ -56,7 +56,7 @@
     "tags": ["onepage", "wordpress", "html", "css", "betheme"],
     "thumb": "img/portfolio/websites/thumb-dkservice.webp",
     "imagemFull": "img/portfolio/websites/home-page-dkservice.webp",
-    "linkOnline": "https://site.vitormartins.net/dkservice/",
+    "linkOnline": "https://site.vitordodesign.com.br/dkservice/",
     "formato": "scroll"
   },
 
@@ -69,7 +69,7 @@
     "tags": ["portfolio", "wordpress", "html", "css", "betheme"],
     "thumb": "img/portfolio/websites/thumb-ecofresh.webp",
     "imagemFull": "img/portfolio/websites/home-page-ecofresh.webp",
-    "linkOnline": "https://site.vitormartins.net/ecofresh/",
+    "linkOnline": "https://site.vitordodesign.com.br/ecofresh/",
     "formato": "scroll"
   },
 
@@ -82,7 +82,7 @@
     "tags": ["onepage", "wordpress", "html", "css", "betheme"],
     "thumb": "img/portfolio/websites/thumb-crlab.webp",
     "imagemFull": "img/portfolio/websites/home-page-crlab.webp",
-    "linkOnline": "https://site.vitormartins.net/crlab/",
+    "linkOnline": "https://site.vitordodesign.com.br/crlab/",
     "formato": "scroll"
   },
 
@@ -95,7 +95,7 @@
     "tags": ["wordpress", "html", "css", "betheme"],
     "thumb": "img/portfolio/websites/thumb-campossanches.webp",
     "imagemFull": "img/portfolio/websites/home-page-campossanches.webp",
-    "linkOnline": "https://site.vitormartins.net/campossanches/",
+    "linkOnline": "https://site.vitordodesign.com.br/campossanches/",
     "formato": "scroll"
   },
 
@@ -108,7 +108,7 @@
     "tags": ["onepage", "wordpress", "html", "css", "elementor"],
     "thumb": "img/portfolio/websites/thumb-blumo.webp",
     "imagemFull": "img/portfolio/websites/home-page-blumo.webp",
-    "linkOnline": "https://site.vitormartins.net/blumo/",
+    "linkOnline": "https://site.vitordodesign.com.br/blumo/",
     "formato": "scroll"
   },
 
@@ -121,7 +121,7 @@
     "tags": ["blog", "wordpress", "html", "css", "betheme"],
     "thumb": "img/portfolio/websites/thumb-scrap.webp",
     "imagemFull": "img/portfolio/websites/home-page-scrap.webp",
-    "linkOnline": "https://site.vitormartins.net/scrap/",
+    "linkOnline": "https://site.vitordodesign.com.br/scrap/",
     "formato": "scroll"
   },
 
@@ -134,7 +134,7 @@
     "tags": ["onepage", "wordpress", "html", "css", "betheme"],
     "thumb": "img/portfolio/websites/thumb-engeplan.webp",
     "imagemFull": "img/portfolio/websites/home-page-engeplan.webp",
-    "linkOnline": "https://site.vitormartins.net/engeplan/",
+    "linkOnline": "https://site.vitordodesign.com.br/engeplan/",
     "formato": "scroll"
   },
 
@@ -147,7 +147,7 @@
     "tags": ["onepage", "wordpress", "html", "css", "betheme"],
     "thumb": "img/portfolio/websites/thumb-brennder.webp",
     "imagemFull": "img/portfolio/websites/home-page-brennder.webp",
-    "linkOnline": "https://site.vitormartins.net/brennder/",
+    "linkOnline": "https://site.vitordodesign.com.br/brennder/",
     "formato": "scroll"
   },
 
@@ -160,7 +160,7 @@
     "tags": ["blog", "wordpress", "html", "css", "betheme"],
     "thumb": "img/portfolio/websites/thumb-rezervo.webp",
     "imagemFull": "img/portfolio/websites/home-page-rezervo.webp",
-    "linkOnline": "https://site.vitormartins.net/rezervo/",
+    "linkOnline": "https://site.vitordodesign.com.br/rezervo/",
     "formato": "scroll"
   },
 
@@ -173,7 +173,7 @@
     "tags": ["onepage", "wordpress", "html", "css", "betheme"],
     "thumb": "img/portfolio/websites/thumb-agape.webp",
     "imagemFull": "img/portfolio/websites/home-page-agape.webp",
-    "linkOnline": "https://site.vitormartins.net/agape/",
+    "linkOnline": "https://site.vitordodesign.com.br/agape/",
     "formato": "scroll"
   },
 
@@ -246,33 +246,23 @@
   },
 
   {
-    "id": "logo-grupo-ama",
+    "id": "logo-hot-burger",
     "tipo": "designs",
     "categoria": ["logo"],
-    "titulo": "Grupo Ama | Serviços Personalizados",
+    "titulo": "Hot Burger | Hamburgueria",
     "descricao": "Suspendisse dignissim lorem non nulla commodo vulputate. Ut at justo sed enim placerat congue. Nam et rhoncus nisi, in dapibus purus. Proin ut quam efficitur, varius purus vel, rutrum massa. In ac mi quis nibh luctus dapibus sed ut arcu. Nulla condimentum aliquam ornare. Ut mollis in augue ullamcorper aliquam. Quisque consectetur dolor ipsum. Sed eget tincidunt eros. Cras at metus sit amet metus consectetur commodo. Vestibulum egestas augue magna, vel varius ipsum pellentesque eget. Pellentesque vel suscipit ex. Nam et euismod ex. Nullam semper nisl ut ante pulvinar, vitae placerat enim porta. Quisque tempus rutrum feugiat.",
-    "tags": ["coreldraw"],
-    "thumb": "img/portfolio/designs/logo-grupo-ama/thumb-logo-grupo-ama.webp",
+    "tags": ["illustrator"],
+    "thumb": "img/portfolio/designs/logo-hot-burger/thumb-logo-hot-burger.jpg",
     "formato": "galeria",
     "imagens": [
-      "img/portfolio/designs/logo-grupo-ama/logo-grupo-ama1.webp",
-      "img/portfolio/designs/logo-grupo-ama/logo-grupo-ama2.webp",
-      "img/portfolio/designs/logo-grupo-ama/logo-grupo-ama3.webp",
-      "img/portfolio/designs/logo-grupo-ama/logo-grupo-ama4.webp",
-      "img/portfolio/designs/logo-grupo-ama/logo-grupo-ama5.webp",
-      "img/portfolio/designs/logo-grupo-ama/logo-grupo-ama6.webp",
-      "img/portfolio/designs/logo-grupo-ama/logo-grupo-ama7.webp",
-      "img/portfolio/designs/logo-grupo-ama/logo-grupo-ama8.webp",
-      "img/portfolio/designs/logo-grupo-ama/logo-grupo-ama9.webp",
-      "img/portfolio/designs/logo-grupo-ama/logo-grupo-ama10.webp",
-      "img/portfolio/designs/logo-grupo-ama/logo-grupo-ama11.webp",
-      "img/portfolio/designs/logo-grupo-ama/logo-grupo-ama12.webp",
-      "img/portfolio/designs/logo-grupo-ama/logo-grupo-ama13.webp",
-      "img/portfolio/designs/logo-grupo-ama/logo-grupo-ama14.webp",
-      "img/portfolio/designs/logo-grupo-ama/logo-grupo-ama15.webp",
-      "img/portfolio/designs/logo-grupo-ama/logo-grupo-ama16.webp",
-      "img/portfolio/designs/logo-grupo-ama/logo-grupo-ama17.webp",
-      "img/portfolio/designs/logo-grupo-ama/logo-grupo-ama18.webp"
+      "img/portfolio/designs/logo-hot-burger/logo-hot-burger1.jpg",
+      "img/portfolio/designs/logo-hot-burger/logo-hot-burger2.jpg",
+      "img/portfolio/designs/logo-hot-burger/logo-hot-burger3.jpg",
+      "img/portfolio/designs/logo-hot-burger/logo-hot-burger4.jpg",
+      "img/portfolio/designs/logo-hot-burger/logo-hot-burger5.jpg",
+      "img/portfolio/designs/logo-hot-burger/logo-hot-burger6.jpg",
+      "img/portfolio/designs/logo-hot-burger/logo-hot-burger7.jpg"
+
     ]
   },
 
@@ -280,9 +270,9 @@
     "id": "motion-tudo-sobre-a-poli",
     "tipo": "designs",
     "categoria": ["video"],
-    "titulo": "Motion Poli | Plataforma de Vendas no WhatsApp",
+    "titulo": "Poli Digital | Plataforma de Vendas no WhatsApp",
     "descricao": "Suspendisse dignissim lorem non nulla commodo vulputate. Ut at justo sed enim placerat congue. Nam et rhoncus nisi, in dapibus purus. Proin ut quam efficitur, varius purus vel, rutrum massa. In ac mi quis nibh luctus dapibus sed ut arcu. Nulla condimentum aliquam ornare. Ut mollis in augue ullamcorper aliquam. Quisque consectetur dolor ipsum. Sed eget tincidunt eros. Cras at metus sit amet metus consectetur commodo. Vestibulum egestas augue magna, vel varius ipsum pellentesque eget. Pellentesque vel suscipit ex. Nam et euismod ex. Nullam semper nisl ut ante pulvinar, vitae placerat enim porta. Quisque tempus rutrum feugiat.",
-    "tags": ["motion", "illustrator"],
+    "tags": ["motion", "premiere", "after-effects"],
     "thumb": "img/portfolio/designs/thumb-motion-tudo-sobre-a-poli.webp",
     "videoUrl": "https://www.youtube.com/watch?v=WAvJKtGvZOM",
     "formato": "video"
@@ -335,7 +325,7 @@
     "categoria": ["video"],
     "titulo": "Cada segundo conta | Segurança Privada",
     "descricao": "Suspendisse dignissim lorem non nulla commodo vulputate. Ut at justo sed enim placerat congue. Nam et rhoncus nisi, in dapibus purus. Proin ut quam efficitur, varius purus vel, rutrum massa. In ac mi quis nibh luctus dapibus sed ut arcu. Nulla condimentum aliquam ornare. Ut mollis in augue ullamcorper aliquam. Quisque consectetur dolor ipsum. Sed eget tincidunt eros. Cras at metus sit amet metus consectetur commodo. Vestibulum egestas augue magna, vel varius ipsum pellentesque eget. Pellentesque vel suscipit ex. Nam et euismod ex. Nullam semper nisl ut ante pulvinar, vitae placerat enim porta. Quisque tempus rutrum feugiat.",
-    "tags": ["anuncio", "premiere", "after-effects"],
+    "tags": ["anuncio", "premiere", "after-effects", "reels"],
     "thumb": "img/portfolio/designs/thumb-anuncio-campos-sanches-cada-segundo-conta.webp",
     "videoUrl": "https://youtube.com/shorts/yUG9emXqBbM",
     "formato": "video"
@@ -370,7 +360,7 @@
     "categoria": ["video"],
     "titulo": "Não é só grama alta | Jardinagem e Paisagismo",
     "descricao": "Suspendisse dignissim lorem non nulla commodo vulputate. Ut at justo sed enim placerat congue. Nam et rhoncus nisi, in dapibus purus. Proin ut quam efficitur, varius purus vel, rutrum massa. In ac mi quis nibh luctus dapibus sed ut arcu. Nulla condimentum aliquam ornare. Ut mollis in augue ullamcorper aliquam. Quisque consectetur dolor ipsum. Sed eget tincidunt eros. Cras at metus sit amet metus consectetur commodo. Vestibulum egestas augue magna, vel varius ipsum pellentesque eget. Pellentesque vel suscipit ex. Nam et euismod ex. Nullam semper nisl ut ante pulvinar, vitae placerat enim porta. Quisque tempus rutrum feugiat.",
-    "tags": ["anuncio", "premiere", "after-effects"],
+    "tags": ["anuncio", "premiere", "after-effects", "reels"],
     "thumb": "img/portfolio/designs/thumb-campos-sanches-grama-alta.webp",
     "videoUrl": "https://youtube.com/shorts/QWvuxi26BFE",
     "formato": "video"
@@ -423,7 +413,7 @@
     "categoria": ["video"],
     "titulo": "Poli Digital | Plataforma com Chatbot",
     "descricao": "Suspendisse dignissim lorem non nulla commodo vulputate. Ut at justo sed enim placerat congue. Nam et rhoncus nisi, in dapibus purus. Proin ut quam efficitur, varius purus vel, rutrum massa. In ac mi quis nibh luctus dapibus sed ut arcu. Nulla condimentum aliquam ornare. Ut mollis in augue ullamcorper aliquam. Quisque consectetur dolor ipsum. Sed eget tincidunt eros. Cras at metus sit amet metus consectetur commodo. Vestibulum egestas augue magna, vel varius ipsum pellentesque eget. Pellentesque vel suscipit ex. Nam et euismod ex. Nullam semper nisl ut ante pulvinar, vitae placerat enim porta. Quisque tempus rutrum feugiat.",
-    "tags": ["anuncio", "premiere", "after-effects"],
+    "tags": ["anuncio", "premiere", "after-effects", "motion", "reels"],
     "thumb": "img/portfolio/designs/thumb-anuncio-poli-digital-plataforma.webp",
     "videoUrl": "https://youtube.com/shorts/bgEbSisNfrQ",
     "formato": "video"
@@ -472,7 +462,7 @@
     "categoria": ["video"],
     "titulo": "Campos Sanches | Dia de faxina",
     "descricao": "Suspendisse dignissim lorem non nulla commodo vulputate. Ut at justo sed enim placerat congue. Nam et rhoncus nisi, in dapibus purus. Proin ut quam efficitur, varius purus vel, rutrum massa. In ac mi quis nibh luctus dapibus sed ut arcu. Nulla condimentum aliquam ornare. Ut mollis in augue ullamcorper aliquam. Quisque consectetur dolor ipsum. Sed eget tincidunt eros. Cras at metus sit amet metus consectetur commodo. Vestibulum egestas augue magna, vel varius ipsum pellentesque eget. Pellentesque vel suscipit ex. Nam et euismod ex. Nullam semper nisl ut ante pulvinar, vitae placerat enim porta. Quisque tempus rutrum feugiat.",
-    "tags": ["anuncio", "premiere", "after-effects"],
+    "tags": ["anuncio", "premiere", "after-effects", "reels"],
     "thumb": "img/portfolio/designs/thumb-campos-sanches-higienizacao.webp",
     "videoUrl": "https://youtube.com/shorts/zip_KkazTDo",
     "formato": "video"
@@ -508,10 +498,71 @@
     "categoria": ["video"],
     "titulo": "Campos Sanches | Não é só um uniforme",
     "descricao": "Suspendisse dignissim lorem non nulla commodo vulputate. Ut at justo sed enim placerat congue. Nam et rhoncus nisi, in dapibus purus. Proin ut quam efficitur, varius purus vel, rutrum massa. In ac mi quis nibh luctus dapibus sed ut arcu. Nulla condimentum aliquam ornare. Ut mollis in augue ullamcorper aliquam. Quisque consectetur dolor ipsum. Sed eget tincidunt eros. Cras at metus sit amet metus consectetur commodo. Vestibulum egestas augue magna, vel varius ipsum pellentesque eget. Pellentesque vel suscipit ex. Nam et euismod ex. Nullam semper nisl ut ante pulvinar, vitae placerat enim porta. Quisque tempus rutrum feugiat.",
-    "tags": ["anuncio", "premiere", "after-effects"],
+    "tags": ["anuncio", "premiere", "after-effects", "reels"],
     "thumb": "img/portfolio/designs/thumb-campos-sanches-uniforme.webp",
     "videoUrl": "https://youtube.com/shorts/757pQDMqpJo",
     "formato": "video"
+  },
+
+  {
+    "id": "cardapio-hotburger",
+    "tipo": "designs",
+    "categoria": ["papelaria"],
+    "titulo": "Cardápio Hot Burger (frente e verso)",
+    "descricao": "Suspendisse dignissim lorem non nulla commodo vulputate. Ut at justo sed enim placerat congue. Nam et rhoncus nisi, in dapibus purus. Proin ut quam efficitur, varius purus vel, rutrum massa. In ac mi quis nibh luctus dapibus sed ut arcu. Nulla condimentum aliquam ornare. Ut mollis in augue ullamcorper aliquam. Quisque consectetur dolor ipsum. Sed eget tincidunt eros. Cras at metus sit amet metus consectetur commodo. Vestibulum egestas augue magna, vel varius ipsum pellentesque eget. Pellentesque vel suscipit ex. Nam et euismod ex. Nullam semper nisl ut ante pulvinar, vitae placerat enim porta. Quisque tempus rutrum feugiat.Suspendisse dignissim lorem non nulla commodo vulputate. Ut at justo sed enim placerat congue. Nam et rhoncus nisi, in dapibus purus. Proin ut quam efficitur, varius purus vel, rutrum massa. In ac mi quis nibh luctus dapibus sed ut arcu. Nulla condimentum aliquam ornare. Ut mollis in augue ullamcorper aliquam. Quisque consectetur dolor ipsum. Sed eget tincidunt eros. Cras at metus sit amet metus consectetur commodo. Vestibulum egestas augue magna, vel varius ipsum pellentesque eget. Pellentesque vel suscipit ex. Nam et euismod ex. Nullam semper nisl ut ante pulvinar, vitae placerat enim porta. Quisque tempus rutrum feugiat.",
+    "tags": ["cardapio", "illustrator"],
+    "thumb": "img/portfolio/designs/hotburger-cardapio/thumb-hotburger-cardapio.jpg",
+    "formato": "galeria",
+    "imagens": [
+      "img/portfolio/designs/hotburger-cardapio/hotburger-cardapio1.jpg",
+      "img/portfolio/designs/hotburger-cardapio/hotburger-cardapio2.jpg",
+      "img/portfolio/designs/hotburger-cardapio/hotburger-cardapio3.jpg"
+    ]
+  },
+
+  {
+    "id": "cartao-de-visita-hotburger",
+    "tipo": "designs",
+    "categoria": ["papelaria"],
+    "titulo": "Cartão de Visita Hot Burger (frente e verso)",
+    "descricao": "Suspendisse dignissim lorem non nulla commodo vulputate. Ut at justo sed enim placerat congue. Nam et rhoncus nisi, in dapibus purus. Proin ut quam efficitur, varius purus vel, rutrum massa. In ac mi quis nibh luctus dapibus sed ut arcu. Nulla condimentum aliquam ornare. Ut mollis in augue ullamcorper aliquam. Quisque consectetur dolor ipsum. Sed eget tincidunt eros. Cras at metus sit amet metus consectetur commodo. Vestibulum egestas augue magna, vel varius ipsum pellentesque eget. Pellentesque vel suscipit ex. Nam et euismod ex. Nullam semper nisl ut ante pulvinar, vitae placerat enim porta. Quisque tempus rutrum feugiat.Suspendisse dignissim lorem non nulla commodo vulputate. Ut at justo sed enim placerat congue. Nam et rhoncus nisi, in dapibus purus. Proin ut quam efficitur, varius purus vel, rutrum massa. In ac mi quis nibh luctus dapibus sed ut arcu. Nulla condimentum aliquam ornare. Ut mollis in augue ullamcorper aliquam. Quisque consectetur dolor ipsum. Sed eget tincidunt eros. Cras at metus sit amet metus consectetur commodo. Vestibulum egestas augue magna, vel varius ipsum pellentesque eget. Pellentesque vel suscipit ex. Nam et euismod ex. Nullam semper nisl ut ante pulvinar, vitae placerat enim porta. Quisque tempus rutrum feugiat.",
+    "tags": ["illustrator", "cartao-de-visita"],
+    "thumb": "img/portfolio/designs/hotburger-cartao-de-visita/thumb-hotburger-cartao-de-visita.jpg",
+    "formato": "galeria",
+    "imagens": [
+      "img/portfolio/designs/hotburger-cartao-de-visita/hotburger-cartao-de-visita1.jpg",
+      "img/portfolio/designs/hotburger-cartao-de-visita/hotburger-cartao-de-visita2.jpg"
+    ]
+  },
+
+  {
+    "id": "papel-timbrado-hotburger",
+    "tipo": "designs",
+    "categoria": ["papelaria"],
+    "titulo": "Papel Timbrado Hot Burger (frente)",
+    "descricao": "Suspendisse dignissim lorem non nulla commodo vulputate. Ut at justo sed enim placerat congue. Nam et rhoncus nisi, in dapibus purus. Proin ut quam efficitur, varius purus vel, rutrum massa. In ac mi quis nibh luctus dapibus sed ut arcu. Nulla condimentum aliquam ornare. Ut mollis in augue ullamcorper aliquam. Quisque consectetur dolor ipsum. Sed eget tincidunt eros. Cras at metus sit amet metus consectetur commodo. Vestibulum egestas augue magna, vel varius ipsum pellentesque eget. Pellentesque vel suscipit ex. Nam et euismod ex. Nullam semper nisl ut ante pulvinar, vitae placerat enim porta. Quisque tempus rutrum feugiat.Suspendisse dignissim lorem non nulla commodo vulputate. Ut at justo sed enim placerat congue. Nam et rhoncus nisi, in dapibus purus. Proin ut quam efficitur, varius purus vel, rutrum massa. In ac mi quis nibh luctus dapibus sed ut arcu. Nulla condimentum aliquam ornare. Ut mollis in augue ullamcorper aliquam. Quisque consectetur dolor ipsum. Sed eget tincidunt eros. Cras at metus sit amet metus consectetur commodo. Vestibulum egestas augue magna, vel varius ipsum pellentesque eget. Pellentesque vel suscipit ex. Nam et euismod ex. Nullam semper nisl ut ante pulvinar, vitae placerat enim porta. Quisque tempus rutrum feugiat.",
+    "tags": ["illustrator", "papel-timbrado"],
+    "thumb": "img/portfolio/designs/hotburger-papel-timbrado/thumb-hotburger-papel-timbrado.jpg",
+    "formato": "galeria",
+    "imagens": [
+      "img/portfolio/designs/hotburger-papel-timbrado/hotburger-papel-timbrado1.jpg",
+      "img/portfolio/designs/hotburger-papel-timbrado/hotburger-papel-timbrado2.jpg"
+    ]
+  },
+
+  {
+    "id": "pasta-bolsa-hotburger",
+    "tipo": "designs",
+    "categoria": ["papelaria"],
+    "titulo": "Pasta Bolsa Hot Burger (frente e verso)",
+    "descricao": "Suspendisse dignissim lorem non nulla commodo vulputate. Ut at justo sed enim placerat congue. Nam et rhoncus nisi, in dapibus purus. Proin ut quam efficitur, varius purus vel, rutrum massa. In ac mi quis nibh luctus dapibus sed ut arcu. Nulla condimentum aliquam ornare. Ut mollis in augue ullamcorper aliquam. Quisque consectetur dolor ipsum. Sed eget tincidunt eros. Cras at metus sit amet metus consectetur commodo. Vestibulum egestas augue magna, vel varius ipsum pellentesque eget. Pellentesque vel suscipit ex. Nam et euismod ex. Nullam semper nisl ut ante pulvinar, vitae placerat enim porta. Quisque tempus rutrum feugiat.Suspendisse dignissim lorem non nulla commodo vulputate. Ut at justo sed enim placerat congue. Nam et rhoncus nisi, in dapibus purus. Proin ut quam efficitur, varius purus vel, rutrum massa. In ac mi quis nibh luctus dapibus sed ut arcu. Nulla condimentum aliquam ornare. Ut mollis in augue ullamcorper aliquam. Quisque consectetur dolor ipsum. Sed eget tincidunt eros. Cras at metus sit amet metus consectetur commodo. Vestibulum egestas augue magna, vel varius ipsum pellentesque eget. Pellentesque vel suscipit ex. Nam et euismod ex. Nullam semper nisl ut ante pulvinar, vitae placerat enim porta. Quisque tempus rutrum feugiat.",
+    "tags": ["illustrator", "pasta-bolsa"],
+    "thumb": "img/portfolio/designs/hotburger-pasta-bolsa/thumb-hotburger-pasta-bolsa.jpg",
+    "formato": "galeria",
+    "imagens": [
+      "img/portfolio/designs/hotburger-pasta-bolsa/hotburger-pasta-bolsa1.jpg",
+      "img/portfolio/designs/hotburger-pasta-bolsa/hotburger-pasta-bolsa2.jpg"
+    ]
   }
 
 ]
