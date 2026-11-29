@@ -311,10 +311,10 @@ function configurarDrag(id) {
     });
 }
 
-// --- AUTOPLAY: avança 1 slide a cada 2 segundos, como clicar na seta da direita ---
+// --- AUTOPLAY: avança 1 slide a cada 4 segundos, como clicar na seta da direita ---
 // Pausa com o mouse em cima do carrossel (cards e setas), enquanto arrasta/toca
 // e com a aba em segundo plano. Ao chegar no último slide, volta para o primeiro.
-const INTERVALO_AUTOPLAY = 2000;
+const INTERVALO_AUTOPLAY = 4000;
 
 function configurarAutoplay(id) {
     const track = document.getElementById(id);
