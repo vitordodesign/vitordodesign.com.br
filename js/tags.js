@@ -11,7 +11,7 @@ export const TAGS = [
     { id: 'blog', label: 'Blog' },
     { id: 'anuncio', label: 'Anúncio' },
     { id: 'motion', label: 'Motion' },
-    { id: 'reel', label: 'Reel' },
+    { id: 'reels', label: 'Reels' },
     { id: 'ebook', label: 'Ebook' },
     { id: 'carrossel', label: 'Carrossel' },
     { id: 'cartao-de-visita', label: 'Cartão de Visita' },
